@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathOperationsWithMixedNumbers_20260311", "MathOperationsWithMixedNumbers_20260311.csproj", "{9A32572C-9F7C-4EF0-9396-70225E833414}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9A32572C-9F7C-4EF0-9396-70225E833414}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A32572C-9F7C-4EF0-9396-70225E833414}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A32572C-9F7C-4EF0-9396-70225E833414}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A32572C-9F7C-4EF0-9396-70225E833414}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {91232938-BE77-45FE-AEFB-51910BDFAB63}
+	EndGlobalSection
+EndGlobal
